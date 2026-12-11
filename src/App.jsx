@@ -1,10 +1,12 @@
 import { Home } from "./Home.jsx";
+
 export function App() {
   return (
-    <div>
+    <>
       <h1>
         <mark>
           <u>Subodh😎😎</u>
+          <i>Raja</i>
         </mark>
       </h1>
       <h1>heyyyyyyyyyyyy</h1>
@@ -17,6 +19,6 @@ export function App() {
       <h1>Satish</h1>
       <h1>Pranesh</h1>
       <Home></Home>
-    </div>
+    </>
   );
 }
